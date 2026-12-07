@@ -258,3 +258,29 @@ button { font: inherit; cursor: pointer; }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .js .revelar:not(.visivel) { opacity: 1; transform: none; }
 }
+
+/* ===== Modo escuro automático (segue o aparelho) ===== */
+:root { color-scheme: light; }
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --cor-texto: #F4EEE9; --cor-texto-suave: #BDB3AB;
+    --cor-fundo: #16120F; --cor-branco: #221C18; --cor-osso: #3A322C;
+    --cor-primaria: #E5483C;
+    --sombra: 0 10px 30px rgba(0, 0, 0, .4); --sombra-forte: 0 18px 40px rgba(0, 0, 0, .55);
+  }
+  .topo { background: rgba(22, 18, 15, .92); border-bottom-color: rgba(255, 255, 255, .06); }
+  .hero { background: radial-gradient(circle at 85% 20%, #3A2117 0, transparent 45%), radial-gradient(circle at 10% 90%, #33191A 0, transparent 40%); }
+  .bolha { background: #2A221D; color: var(--cor-texto); }
+  .filtro[aria-selected="true"] { background: var(--cor-primaria); border-color: var(--cor-primaria); color: #fff; }
+  .diferenciais span, .opcoes input:checked + span { background: #3A1E1C; }
+  .sobre-foto.sem-foto { background: url("assets/logo.jpg") center / 60% no-repeat, linear-gradient(135deg, #3A2117, #33191A); }
+  .como { background: #1E1916; }
+  .num { color: #1E1916; }
+  .rodape { background: #0F0C0A; }
+  .modal-caixa > .fechar { background: var(--cor-osso); color: var(--cor-texto); }
+  .pular, .aviso { background: #3A322C; color: #fff; }
+}
+
+/* Cartões do catálogo do mesmo tamanho: preço e botão sempre alinhados no fim do cartão */
+.produto-rodape { margin-top: auto; padding-top: 8px; }
