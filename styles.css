@@ -281,3 +281,6 @@ button { font: inherit; cursor: pointer; }
   .modal-caixa > .fechar { background: var(--cor-osso); color: var(--cor-texto); }
   .pular, .aviso { background: #3A322C; color: #fff; }
 }
+
+/* Cartões do catálogo do mesmo tamanho: preço e botão sempre alinhados no fim do cartão */
+.produto-rodape { margin-top: auto; padding-top: 8px; }
